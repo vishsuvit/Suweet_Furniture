@@ -109,6 +109,14 @@ CREATE TABLE IF NOT EXISTS settings (
     "Theme" TEXT
 );
 
+-- Users Table for Login
+CREATE TABLE IF NOT EXISTS users (
+    "Login ID" TEXT PRIMARY KEY,
+    "Password" TEXT NOT NULL,
+    "Full Name" TEXT,
+    "Role" TEXT DEFAULT 'admin'
+);
+
 -- Activity Log Table
 CREATE TABLE IF NOT EXISTS activity_log (
     id SERIAL PRIMARY KEY,
