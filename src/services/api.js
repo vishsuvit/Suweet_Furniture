@@ -1,5 +1,5 @@
-// Backend API URL
-const API_BASE_URL = 'http://localhost:5000/api'
+// Backend API URL (use environment variable for production, relative path for local dev)
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || '/api'
 
 // Helper to clean and parse numbers
 export const cleanNumber = (value) => {
